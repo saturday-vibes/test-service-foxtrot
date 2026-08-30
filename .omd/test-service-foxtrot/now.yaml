@@ -1,0 +1,5 @@
+omd_service: test-service-foxtrot
+omd_component:
+  name: test-service-foxtrot
+  omd_type: library
+omd_schema_version: v1.2.0
